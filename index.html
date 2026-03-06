@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amaechi Samuel Chisom</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="#home" class="logo">Sam Analyze<span>.</span></a>
+    <ul id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section id="home">
+    <div class="container hero-flex">
+      <div class="hero-text">
+        <p class="label">Hello, I'm</p>
+        <h1>Amaechi<br /><em>Samuel Chisom</em></h1>
+        <p class="typed-wrap"><span id="typed"></span><span class="cursor"></span></p>
+        <p class="sub">IT student at FUTO passionate about data analysis and turning numbers into insights.</p>
+        <div class="btn-row">
+          <a href="#portfolio" class="btn blue">My Services</a>
+          <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+        <div id="react-badge"></div>
+      </div>
+      <div class="photo-frame">
+        <img src="photo.jpg" alt="Amaechi Samuel Chisom" />
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <p class="label">About Me</p>
+      <h2>Who I Am</h2>
+      <div class="line"></div>
+      <div class="about-flex">
+        <div class="about-img">
+          <img src="photo.jpg" alt="Amaechi Samuel" />
+        </div>
+        <div class="about-text">
+          <p>I'm <strong>Amaechi Samuel Chisom</strong> from <strong>Abia State</strong>, raised in Port Harcourt. I'm a <strong>200-level IT student at FUTO</strong>.</p>
+          <p>I love gathering and analyzing data to uncover meaningful patterns. Outside academics, I enjoy playing volleyball.</p>
+          <div class="info-grid">
+            <div><b>Origin</b><span>Abia State</span></div>
+            <div><b>Based</b><span>Port Harcourt</span></div>
+            <div><b>School</b><span>FUTO — 200L IT</span></div>
+            <div><b>Hobby</b><span>Volleyball & Data</span></div>
+          </div>
+          <div class="tags">
+            <span>Excel</span><span>Python</span><span>SQL</span>
+            <span>Power BI</span><span>Tableau</span><span>Statistics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="container">
+      <p class="label">What I Do</p>
+      <h2>My Services</h2>
+      <div class="line"></div>
+      <div id="react-services"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <p class="label">Reach Out</p>
+      <h2>Contact Me</h2>
+      <div class="line"></div>
+      <div class="contact-flex">
+        <div>
+          <p class="sub2">Have a data project or just want to connect? I'd love to hear from you.</p>
+          <a href="tel:+2349073331101" class="clink"> +234 907 333 1101</a>
+          <a href="https://wa.me/2349073331101" class="clink" target="_blank">💬 WhatsApp: 09073331101</a>
+          <div class="socials">
+            <a href="https://instagram.com/samuel_chi" target="_blank">Instagram</a>
+            <a href="https://facebook.com/chisom-samuel" target="_blank">Facebook</a>
+            <a href="https://linkedin.com/in/Amaechisamuel" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+        <form id="form">
+          <input type="text" id="fname" placeholder="Your Name" />
+          <input type="email" id="femail" placeholder="Email Address" />
+          <textarea id="fmsg" placeholder="Your message..."></textarea>
+          <button type="submit" class="btn blue">Send Message</button>
+          <p id="form-msg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2025 <span>Amaechi Samuel Chisom</span>. All rights reserved.</footer>
+
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="main.js"></script>
+  <script src="components.js"></script>
+</body>
+</html>
